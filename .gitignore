@@ -1,0 +1,34 @@
+# Entorno y secretos
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Vector store persistente
+.chroma/
+chroma_db/
+*.sqlite3
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Herramientas / editores
+.vscode/
+.idea/
+.DS_Store
+
+# Logs y cachés
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
