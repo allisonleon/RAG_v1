@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-rag"
+version = "0.1.0"
+description = "Sistema Agentic RAG adaptativo con LangGraph, OpenAI y Tavily"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langchain-community>=0.3.0",
+    "langchain-chroma>=0.1.4",
+    "langchain-text-splitters>=0.3.0",
+    "chromadb>=0.5.0",
+    "tavily-python>=0.5.0",
+    "beautifulsoup4>=4.12.0",
+    "tiktoken>=0.7.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+adaptive-rag = "adaptive_rag.app:main"
+
+[tool.setuptools.packages.find]
+include = ["adaptive_rag*"]
